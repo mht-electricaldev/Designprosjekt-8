@@ -17,7 +17,7 @@ frekvenserNærbilde = np.linspace(0,0.5,100)
 # ax2.set_xlim([0,0.5])
 # ax2.set_xlabel("Frekvenser [Hz]")
 
-plt.plot(frekvenser, sinc(frekvenser),'r-', label="sinc(x)")
+plt.plot(frekvenser, sinc(frekvenser),'r-', label="sinc(f)")
 plt.ylabel("Amplitude [$V_{rms}$]", fontsize=14)
 plt.xlabel("Frekvenser [Hz]", fontsize=14)
 plt.title("Eksempel av den normaliserte sinc-funksjon i frekvensplanet med $f=1$ Hz", fontsize=14)
