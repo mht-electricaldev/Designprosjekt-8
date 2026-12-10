@@ -13,3 +13,5 @@ Sammenligning av frekvensresponser.py plotter Frekvensrespons nærbilde 100 avg 
 Frekvensanalyse med filter.py plotter Frekvensrespons oversiktsbilde 1000 avg rms.csv og Frekvensrespons nærbilde 100 avg rms.csv (Figur 15)
 
 sinc-funksjonen.py plotter den illustrative figuren i prinsipiell løsning. 
+
+Utregning av knekkfrekvenser, senterfrekvenser og forsterkning er gjort i: Amplituderespons til filteret.py
