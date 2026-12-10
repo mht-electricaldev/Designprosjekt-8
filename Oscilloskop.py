@@ -24,13 +24,16 @@ with open(filename1) as csvfile:
         values = [float(value) for value in datapoint]
         data1.append(values)
 time1 = [(p[0]) for p in data1]
-ch11 = [(p[1]) for p in data1] 
+ch11 = [(p[1]) for p in data1]
+
+
 
 plt.plot(time1, ch11, label="$s(t)$")
 plt.plot(time,ch1, label="$y(t)$")
-plt.ylabel("Spenning [V]")
-plt.xlabel("Tid [ms]")
-plt.title("Sammenligning mellom oscilloskopet til $y(t)$ og $s(t)$")
-plt.xlim([-0.0005,0.0005])
-plt.legend()
+plt.ylabel("Spenning [V]", fontsize=14)
+plt.xlabel("Tid [ms]", fontsize=14)
+plt.title("Sammenligning mellom oscilloskopet til $y(t)$ og $s(t)$", fontsize=14)
+plt.xticks([-0.00025, 0, 0.00025], [-2.5, 0,2.5])
+plt.xlim([-0.0003,0.0003])
+plt.legend(fontsize=14)
 plt.show()
