@@ -14,15 +14,15 @@ with open(filename) as csvfile:
 time = [(p[0]) for p in data]
 ch1 = [(p[1]) for p in data] # Nærbilde
 
-senterfrekvens = np.max(ch1)
+senterfrekvens = np.max(ch1) # Utregning av senterfrekvens
 print(senterfrekvens)
 cutOffFrekvenser = []
 
-for i in range(len(ch1)):
+for i in range(len(ch1)): # Utregning av knekkfrekvenser
     if ch1[i] >= 4.65:
         cutOffFrekvenser.append(time[i])
-    if ch1[i] == 7.651374348456399:
-        print(time[i])
+    if ch1[i] == 7.651374348456399: # Fant høyeste punkt på csv-fila og printet så ut frekvensen dette tilsvarte
+        print(time[i]) 
 
 nedreCO = cutOffFrekvenser[0]
 øvreCO = cutOffFrekvenser[-1]
