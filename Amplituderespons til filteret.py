@@ -41,27 +41,22 @@ with open(filename1) as csvfile:
 time1 = [(p[0]) for p in data1]
 ch11 = [(p[1]) for p in data1] # oversiktsbilde
 
-fig, (nærbilde,oversiktsbilde) = plt.subplots(1,2)
+fig, (nærbilde) = plt.subplots(1,1)
 fig.suptitle("Amplituderesponsen til Deliyannis-friend-båndpassfilteret", fontsize=14)
-nærbilde.plot(time, ch1, color='C1',label="amplituderespons")
+nærbilde.plot(time, ch1, color='C1',label="|$Y(f)$|")
 nærbilde.plot([3112, 3112], [-10,10], 'r--',label="$f_{c,min}$")
 nærbilde.plot([3358, 3358], [-10,10], 'r--',label="$f_{c,max}$")
-nærbilde.plot([3120,3120], [-10,10], 'g--',label="$Teoretisk $f_0$")
-nærbilde.plot([3221,3221], [7.65,7.65], 'bo',label="Realisert $f_0")
+nærbilde.plot([3120,3120], [-10,10], 'g--',label="Teoretisk $f_0$")
+nærbilde.plot([3221,3221], [7.65,7.65], 'bo',label="Realisert $f_0$")
+print("Q-faktor", (3222)/(3358-3112))
 
-print("Q-faktor", (3221)/(3360-3120))
-
-nærbilde.set_title("Nærbilde", fontsize=14)
-nærbilde.set_xlabel("Frekvenser [kHz]", fontsize=14)
-nærbilde.set_ylabel("Amplitude [$V_{rms}$]", fontsize=14)
+nærbilde.set_xlabel("Frekvenser [Hz]", fontsize=14)
+nærbilde.set_ylabel("Amplitude [dB]", fontsize=14)
 nærbilde.set_xlim([2800,3800])
 nærbilde.set_ylim([-10,10])
-nærbilde.legend(fontsize=14,loc='upper right')
+nærbilde.legend(fontsize=12,loc='upper right')
 
-oversiktsbilde.plot(time1, ch11, color='C1', label="Amplituderesponsen")
-oversiktsbilde.set_title("Oversiktsbilde", fontsize=14)
-oversiktsbilde.set_xlabel("Frekvenser [Hz]", fontsize=14)
-oversiktsbilde.set_ylabel("Amplitude [dB]", fontsize=14)
-oversiktsbilde.legend(fontsize=14,loc='upper right')
 plt.show()
+
+
 
